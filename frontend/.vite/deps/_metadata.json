@@ -1,0 +1,68 @@
+{
+  "hash": "dc0d3e4b",
+  "configHash": "6466f0de",
+  "lockfileHash": "84b8bf82",
+  "browserHash": "6aae24c2",
+  "optimized": {
+    "axios": {
+      "src": "../../node_modules/axios/index.js",
+      "file": "axios.js",
+      "fileHash": "dfa71870",
+      "needsInterop": false
+    },
+    "chart.js": {
+      "src": "../../node_modules/chart.js/dist/chart.js",
+      "file": "chart__js.js",
+      "fileHash": "cd712df5",
+      "needsInterop": false
+    },
+    "react-chartjs-2": {
+      "src": "../../node_modules/react-chartjs-2/dist/index.js",
+      "file": "react-chartjs-2.js",
+      "fileHash": "dbdc9f74",
+      "needsInterop": false
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "b7b13438",
+      "needsInterop": true
+    },
+    "react-router-dom": {
+      "src": "../../node_modules/react-router-dom/dist/index.js",
+      "file": "react-router-dom.js",
+      "fileHash": "5720d66a",
+      "needsInterop": false
+    },
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "f8a46421",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "0d284dff",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chart-Ux_fydla": {
+      "file": "chart-Ux_fydla.js",
+      "isDynamicEntry": false
+    },
+    "chunk-DUEDWNxO": {
+      "file": "chunk-DUEDWNxO.js",
+      "isDynamicEntry": false
+    },
+    "react-DVLWGUHu": {
+      "file": "react-DVLWGUHu.js",
+      "isDynamicEntry": false
+    },
+    "react-dom-BDz0e_EX": {
+      "file": "react-dom-BDz0e_EX.js",
+      "isDynamicEntry": false
+    }
+  }
+}
